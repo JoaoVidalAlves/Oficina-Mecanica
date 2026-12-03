@@ -38,16 +38,11 @@ Os programas ficam na pasta `build/` (ou `build/Debug/` com o compilador da Micr
 O teste das exceções:
 
 ```
-g++ -std=c++17 -Wall -Wextra -Iinclude tests/teste_excecoes.cpp -o teste_excecoes
-./teste_excecoes
+g++ -std=c++17 -Wall -Wextra -Iinclude tests/teste_caixa.cpp $(find src -name '*.cpp' ! -name main.cpp) -o teste_caixa
+./teste_*
 ```
 
 O programa completo, quando houver arquivos em `src/`:
 
 - Linux, Mac ou Git Bash: `g++ -std=c++17 -Iinclude $(find src -name '*.cpp') -o oficina`
 - PowerShell: `g++ -std=c++17 -Iinclude (Get-ChildItem src -Recurse -Filter *.cpp).FullName -o oficina`
-
-## Estado atual
-
-- Concluído: exceções (`include/comum/excecoes.h`), hierarquia de pessoas e de veículos.
-- Pendente: estoque, orçamento, ordem de serviço, caixa, menu e gravação em arquivo. 
