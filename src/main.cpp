@@ -25,7 +25,7 @@
 #include "veiculos/caminhonete.h"
 #include "estoque/peca.h"
 #include "servicos/orcamento.h"
-#include "servicos/ordemservico.h"
+#include "servicos/ordemServico.h"
 
 // Funcoes auxiliares que so existem dentro deste arquivo.
 namespace

@@ -10,7 +10,7 @@
 #include "estoque/peca.h"
 #include "pessoas/mecanico.h"
 #include "servicos/orcamento.h"
-#include "servicos/ordemservico.h"
+#include "servicos/ordemServico.h"
 #include "veiculos/carro.h"
 
 int falhas = 0;

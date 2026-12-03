@@ -11,7 +11,7 @@
 #include "estoque/estoque.h"
 #include "estoque/compra.h"
 #include "servicos/orcamento.h"
-#include "servicos/ordemservico.h"
+#include "servicos/ordemServico.h"
 #include "financeiro/caixa.h"
 
 // O balcao da oficina. O Menu nunca mexe direto em pecas, orcamentos ou caixa:
